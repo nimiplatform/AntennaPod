@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="AntennaPod">
+  <defs>
+    <linearGradient id="ap-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="55%" stop-color="#1d9bf0" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="60" fill="url(#ap-bg)" />
+  <path d="M 33.5 92.5 A 42 42 0 1 1 94.5 92.5" fill="none" stroke="#dbeafe" stroke-opacity="0.72" stroke-width="8.5" stroke-linecap="round" />
+  <path d="M 43 84 A 28 28 0 1 1 85 84" fill="none" stroke="#eff6ff" stroke-opacity="0.88" stroke-width="8" stroke-linecap="round" />
+  <circle cx="64" cy="62" r="11" fill="#ffffff" />
+  <path d="M 55.5 67 L 41 116 L 52 118 L 57.5 97 L 70.5 97 L 76 118 L 87 116 L 72.5 67 Z M 60.2 87 L 64 73.5 L 67.8 87 Z" fill="#ffffff" />
+</svg>
