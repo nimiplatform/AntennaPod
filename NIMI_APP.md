@@ -31,4 +31,4 @@ Zero-ad, local-first independent podcast manager in your browser—manage your Q
 - Because this app runs fully client-side without a proxy server, live HTTP RSS feed polling is limited by remote feed CORS headers; pasting RSS 2.0 XML directly or importing OPML 2.0 files works reliably offline.
 - Audio playback supports browser-decoded formats (`.mp3`, `.m4a`, `.ogg`, `.wav`). Background mobile downloads, Android Auto, and gpodder server sync are not bundled in this web adaptation.
 - AI-generated takeaways, bookmarks, and commute queue plans are assistive drafts—review them before saving or applying them.
-- Adapted from the open-source [AntennaPod](https://github.com/AntennaPod/AntennaPod) project (GPL-3.0 with MIT-licensed parts). Report Nimi adaptation issues at [nimiplatform/AntennaPod](https://github.com/nimiplatform/AntennaPod/issues).
+- Adapted from the open-source [AntennaPod](https://github.com/AntennaPod/AntennaPod) project (GPL-3.0 with MIT-licensed parts). Report Nimi adaptation issues on the [Nimi issue tracker](https://github.com/nimiplatform/nimi/issues).
